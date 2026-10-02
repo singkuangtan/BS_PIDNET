@@ -7,6 +7,7 @@ Look at the original PIDNet github
 
 My one is the modification of the original.
 My network is convex and has error correction abilities during training.
+In some cases, Polyak averaging is needed to stabilise the training and get full convergence.
 
 Please read my paper for more details.
 
